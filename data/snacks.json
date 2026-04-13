@@ -1,28 +1,812 @@
 {
   "contributors": {
+    "baekgangmin": {
+      "total_calories": 1680,
+      "display_name": "백강민",
+      "snacks": [
+        {
+          "name": "콘칩",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 330,
+          "calories_per_individual": 330,
+          "total_calories": 1320
+        },
+        {
+          "name": "게토레이",
+          "quantity": 3,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 120,
+          "calories_per_individual": 120,
+          "total_calories": 360
+        }
+      ]
+    },
+    "baemin": {
+      "total_calories": 2690,
+      "display_name": "배민",
+      "snacks": [
+        {
+          "name": "스니커즈",
+          "quantity": 8,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 280,
+          "calories_per_individual": 280,
+          "total_calories": 2240
+        },
+        {
+          "name": "핫초코",
+          "quantity": 3,
+          "unit": "잔",
+          "count_per_unit": 1,
+          "individual_unit": "잔",
+          "calories_per_unit": 150,
+          "calories_per_individual": 150,
+          "total_calories": 450
+        }
+      ]
+    },
+    "choijaemin": {
+      "total_calories": 1680,
+      "display_name": "최재민",
+      "snacks": [
+        {
+          "name": "오레오",
+          "quantity": 2,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 480,
+          "calories_per_individual": 480,
+          "total_calories": 960
+        },
+        {
+          "name": "초코우유",
+          "quantity": 4,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 180,
+          "calories_per_individual": 180,
+          "total_calories": 720
+        }
+      ]
+    },
+    "choiwooseok": {
+      "total_calories": 1040,
+      "display_name": "최우석",
+      "snacks": [
+        {
+          "name": "썬칩",
+          "quantity": 2,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 360,
+          "calories_per_individual": 360,
+          "total_calories": 720
+        },
+        {
+          "name": "토레타",
+          "quantity": 4,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 80,
+          "calories_per_individual": 80,
+          "total_calories": 320
+        }
+      ]
+    },
+    "gwonsebin": {
+      "total_calories": 1560,
+      "display_name": "권세빈",
+      "snacks": [
+        {
+          "name": "칙촉",
+          "quantity": 2,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 420,
+          "calories_per_individual": 420,
+          "total_calories": 840
+        },
+        {
+          "name": "딸기우유",
+          "quantity": 4,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 180,
+          "calories_per_individual": 180,
+          "total_calories": 720
+        }
+      ]
+    },
+    "hanjungyo": {
+      "total_calories": 7550,
+      "display_name": "한준교",
+      "snacks": [
+        {
+          "name": "칸쵸",
+          "quantity": 8,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 260,
+          "calories_per_individual": 260,
+          "total_calories": 2080
+        },
+        {
+          "name": "환타",
+          "quantity": 10,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 160,
+          "calories_per_individual": 160,
+          "total_calories": 1600
+        },
+        {
+          "name": "허니버터칩",
+          "quantity": 5,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 390,
+          "calories_per_individual": 390,
+          "total_calories": 1950
+        },
+        {
+          "name": "오레오",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 480,
+          "calories_per_individual": 480,
+          "total_calories": 1920
+        }
+      ]
+    },
+    "imjinyeong": {
+      "total_calories": 1440,
+      "display_name": "임진영",
+      "snacks": [
+        {
+          "name": "에이스",
+          "quantity": 2,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 360,
+          "calories_per_individual": 360,
+          "total_calories": 720
+        },
+        {
+          "name": "카페라떼",
+          "quantity": 4,
+          "unit": "잔",
+          "count_per_unit": 1,
+          "individual_unit": "잔",
+          "calories_per_unit": 180,
+          "calories_per_individual": 180,
+          "total_calories": 720
+        }
+      ]
+    },
+    "imseha": {
+      "total_calories": 2320,
+      "display_name": "임세하",
+      "snacks": [
+        {
+          "name": "다이제",
+          "quantity": 1,
+          "unit": "박스",
+          "count_per_unit": 12,
+          "individual_unit": "개",
+          "calories_per_unit": 1800,
+          "calories_per_individual": 150,
+          "total_calories": 1800
+        },
+        {
+          "name": "아이스티",
+          "quantity": 4,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 130,
+          "calories_per_individual": 130,
+          "total_calories": 520
+        }
+      ]
+    },
+    "imsuhyeon": {
+      "total_calories": 9100,
+      "display_name": "임수현",
+      "snacks": [
+        {
+          "name": "초코파이",
+          "quantity": 2,
+          "unit": "박스",
+          "count_per_unit": 12,
+          "individual_unit": "개",
+          "calories_per_unit": 4200,
+          "calories_per_individual": 350,
+          "total_calories": 8400
+        },
+        {
+          "name": "콜라",
+          "quantity": 5,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 140,
+          "calories_per_individual": 140,
+          "total_calories": 700
+        }
+      ]
+    },
+    "janghyobin": {
+      "total_calories": 1140,
+      "display_name": "장효빈",
+      "snacks": [
+        {
+          "name": "자갈치",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 280,
+          "calories_per_individual": 280,
+          "total_calories": 840
+        },
+        {
+          "name": "레몬에이드",
+          "quantity": 2,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 150,
+          "calories_per_individual": 150,
+          "total_calories": 300
+        }
+      ]
+    },
+    "jangjaehun": {
+      "total_calories": 1500,
+      "display_name": "장재훈",
+      "snacks": [
+        {
+          "name": "맛동산",
+          "quantity": 2,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 450,
+          "calories_per_individual": 450,
+          "total_calories": 900
+        },
+        {
+          "name": "코코팜",
+          "quantity": 5,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 120,
+          "calories_per_individual": 120,
+          "total_calories": 600
+        }
+      ]
+    },
+    "jeongchanhyeok": {
+      "total_calories": 2400,
+      "display_name": "정찬혁",
+      "snacks": [
+        {
+          "name": "감자깡",
+          "quantity": 6,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 310,
+          "calories_per_individual": 310,
+          "total_calories": 1860
+        },
+        {
+          "name": "웰치스",
+          "quantity": 3,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 180,
+          "calories_per_individual": 180,
+          "total_calories": 540
+        }
+      ]
+    },
+    "jeongjehwan": {
+      "total_calories": 9660,
+      "display_name": "정재환",
+      "snacks": [
+        {
+          "name": "양파링",
+          "quantity": 12,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 330,
+          "calories_per_individual": 330,
+          "total_calories": 3960
+        },
+        {
+          "name": "커피우유",
+          "quantity": 10,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 150,
+          "calories_per_individual": 150,
+          "total_calories": 1500
+        },
+        {
+          "name": "포카칩",
+          "quantity": 6,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 350,
+          "calories_per_individual": 350,
+          "total_calories": 2100
+        },
+        {
+          "name": "콜라",
+          "quantity": 15,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 140,
+          "calories_per_individual": 140,
+          "total_calories": 2100
+        }
+      ]
+    },
+    "kimgyeongrok": {
+      "total_calories": 30140,
+      "display_name": "김경록",
+      "snacks": [
+        {
+          "name": "프링글스",
+          "quantity": 10,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 530,
+          "calories_per_individual": 530,
+          "total_calories": 5300
+        },
+        {
+          "name": "몬스터에너지",
+          "quantity": 20,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 210,
+          "calories_per_individual": 210,
+          "total_calories": 4200
+        },
+        {
+          "name": "새우깡",
+          "quantity": 8,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 480,
+          "calories_per_individual": 480,
+          "total_calories": 3840
+        },
+        {
+          "name": "초코파이",
+          "quantity": 3,
+          "unit": "박스",
+          "count_per_unit": 12,
+          "individual_unit": "개",
+          "calories_per_unit": 4200,
+          "calories_per_individual": 350,
+          "total_calories": 12600
+        },
+        {
+          "name": "스니커즈",
+          "quantity": 15,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 280,
+          "calories_per_individual": 280,
+          "total_calories": 4200
+        }
+      ]
+    },
+    "kimhyeonmun": {
+      "total_calories": 1630,
+      "display_name": "김현문",
+      "snacks": [
+        {
+          "name": "꼬깔콘",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 310,
+          "calories_per_individual": 310,
+          "total_calories": 1240
+        },
+        {
+          "name": "밀키스",
+          "quantity": 3,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 130,
+          "calories_per_individual": 130,
+          "total_calories": 390
+        }
+      ]
+    },
+    "kimjunseo": {
+      "total_calories": 1570,
+      "display_name": "김준서",
+      "snacks": [
+        {
+          "name": "포카칩",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 350,
+          "calories_per_individual": 350,
+          "total_calories": 1050
+        },
+        {
+          "name": "사이다",
+          "quantity": 4,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 130,
+          "calories_per_individual": 130,
+          "total_calories": 520
+        }
+      ]
+    },
+    "kimnaryeong": {
+      "total_calories": 90,
+      "display_name": "김나령",
+      "snacks": [
+        {
+          "name": "마이쮸",
+          "quantity": 2,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 45,
+          "calories_per_individual": 45,
+          "total_calories": 90
+        }
+      ]
+    },
+    "kimyeonsu": {
+      "total_calories": 1170,
+      "display_name": "김연수",
+      "snacks": [
+        {
+          "name": "허니버터칩",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 390,
+          "calories_per_individual": 390,
+          "total_calories": 1170
+        }
+      ]
+    },
+    "kimyubin": {
+      "total_calories": 1190,
+      "display_name": "김유빈",
+      "snacks": [
+        {
+          "name": "고래밥",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 200,
+          "calories_per_individual": 200,
+          "total_calories": 800
+        },
+        {
+          "name": "비타500",
+          "quantity": 6,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 65,
+          "calories_per_individual": 65,
+          "total_calories": 390
+        }
+      ]
+    },
+    "leechaeyeon": {
+      "total_calories": 1725,
+      "display_name": "이채연",
+      "snacks": [
+        {
+          "name": "마가렛트",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 350,
+          "calories_per_individual": 350,
+          "total_calories": 1400
+        },
+        {
+          "name": "요구르트",
+          "quantity": 5,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 65,
+          "calories_per_individual": 65,
+          "total_calories": 325
+        }
+      ]
+    },
+    "leejunsu": {
+      "total_calories": 2520,
+      "display_name": "이준수",
+      "snacks": [
+        {
+          "name": "버터와플",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 400,
+          "calories_per_individual": 400,
+          "total_calories": 1200
+        },
+        {
+          "name": "바나나우유",
+          "quantity": 6,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 220,
+          "calories_per_individual": 220,
+          "total_calories": 1320
+        }
+      ]
+    },
+    "leejuwon": {
+      "total_calories": 1400,
+      "display_name": "이주원",
+      "snacks": [
+        {
+          "name": "홈런볼",
+          "quantity": 4,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 280,
+          "calories_per_individual": 280,
+          "total_calories": 1120
+        },
+        {
+          "name": "맥콜",
+          "quantity": 2,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 140,
+          "calories_per_individual": 140,
+          "total_calories": 280
+        }
+      ]
+    },
+    "leesungmin": {
+      "total_calories": 1600,
+      "display_name": "이성민",
+      "snacks": [
+        {
+          "name": "쿠크다스",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 350,
+          "calories_per_individual": 350,
+          "total_calories": 1050
+        },
+        {
+          "name": "데미소다",
+          "quantity": 5,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 110,
+          "calories_per_individual": 110,
+          "total_calories": 550
+        }
+      ]
+    },
+    "minjihong": {
+      "total_calories": 1240,
+      "display_name": "민지홍",
+      "snacks": [
+        {
+          "name": "빼빼로",
+          "quantity": 5,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 200,
+          "calories_per_individual": 200,
+          "total_calories": 1000
+        },
+        {
+          "name": "핫식스",
+          "quantity": 2,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 120,
+          "calories_per_individual": 120,
+          "total_calories": 240
+        }
+      ]
+    },
+    "parkdongmin": {
+      "total_calories": 21040,
+      "display_name": "박동민",
+      "snacks": [
+        {
+          "name": "오예스",
+          "quantity": 3,
+          "unit": "박스",
+          "count_per_unit": 12,
+          "individual_unit": "개",
+          "calories_per_unit": 1920,
+          "calories_per_individual": 160,
+          "total_calories": 5760
+        },
+        {
+          "name": "새우깡",
+          "quantity": 12,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 480,
+          "calories_per_individual": 480,
+          "total_calories": 5760
+        },
+        {
+          "name": "초코파이",
+          "quantity": 2,
+          "unit": "박스",
+          "count_per_unit": 12,
+          "individual_unit": "개",
+          "calories_per_unit": 4200,
+          "calories_per_individual": 350,
+          "total_calories": 8400
+        },
+        {
+          "name": "콜라",
+          "quantity": 8,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 140,
+          "calories_per_individual": 140,
+          "total_calories": 1120
+        }
+      ]
+    },
+    "parkjihyeon": {
+      "total_calories": 320,
+      "display_name": "박지현",
+      "snacks": [
+        {
+          "name": "브라우니",
+          "quantity": 1,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 320,
+          "calories_per_individual": 320,
+          "total_calories": 320
+        }
+      ]
+    },
+    "seojiyun": {
+      "total_calories": 120,
+      "display_name": "서지윤",
+      "snacks": [
+        {
+          "name": "마카롱",
+          "quantity": 1,
+          "unit": "개",
+          "count_per_unit": 1,
+          "individual_unit": "개",
+          "calories_per_unit": 120,
+          "calories_per_individual": 120,
+          "total_calories": 120
+        }
+      ]
+    },
     "sisoin": {
       "total_calories": 9600,
       "display_name": "배민준",
       "snacks": [
         {
           "name": "새우깡",
-          "quantity": 15,
+          "quantity": 20,
           "unit": "봉지",
           "count_per_unit": 1,
           "individual_unit": "봉지",
           "calories_per_unit": 480,
           "calories_per_individual": 480,
-          "total_calories": 7200
+          "total_calories": 9600
+        }
+      ]
+    },
+    "yangjeongwoo": {
+      "total_calories": 1180,
+      "display_name": "양정우",
+      "snacks": [
+        {
+          "name": "치토스",
+          "quantity": 3,
+          "unit": "봉지",
+          "count_per_unit": 1,
+          "individual_unit": "봉지",
+          "calories_per_unit": 340,
+          "calories_per_individual": 340,
+          "total_calories": 1020
         },
         {
-          "name": "새우깡",
-          "quantity": 5,
+          "name": "파워에이드",
+          "quantity": 2,
+          "unit": "캔",
+          "count_per_unit": 1,
+          "individual_unit": "캔",
+          "calories_per_unit": 80,
+          "calories_per_individual": 80,
+          "total_calories": 160
+        }
+      ]
+    },
+    "yangyewon": {
+      "total_calories": 280,
+      "display_name": "양예원",
+      "snacks": [
+        {
+          "name": "초코송이",
+          "quantity": 1,
           "unit": "봉지",
           "count_per_unit": 1,
           "individual_unit": "봉지",
-          "calories_per_unit": 480,
-          "calories_per_individual": 480,
-          "total_calories": 2400
+          "calories_per_unit": 280,
+          "calories_per_individual": 280,
+          "total_calories": 280
         }
       ]
     }
@@ -34,6 +818,398 @@
       "count_per_unit": 1,
       "individual_unit": "봉지",
       "calories_per_individual": 480
+    },
+    "초코파이_박스": {
+      "calories_per_unit": 4200,
+      "unit": "박스",
+      "count_per_unit": 12,
+      "individual_unit": "개",
+      "calories_per_individual": 350
+    },
+    "콜라_캔": {
+      "calories_per_unit": 140,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 140
+    },
+    "포카칩_봉지": {
+      "calories_per_unit": 350,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 350
+    },
+    "사이다_캔": {
+      "calories_per_unit": 130,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 130
+    },
+    "오예스_박스": {
+      "calories_per_unit": 1920,
+      "unit": "박스",
+      "count_per_unit": 12,
+      "individual_unit": "개",
+      "calories_per_individual": 160
+    },
+    "빼빼로_개": {
+      "calories_per_unit": 200,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 200
+    },
+    "핫식스_캔": {
+      "calories_per_unit": 120,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 120
+    },
+    "꼬깔콘_봉지": {
+      "calories_per_unit": 310,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 310
+    },
+    "밀키스_캔": {
+      "calories_per_unit": 130,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 130
+    },
+    "마카롱_개": {
+      "calories_per_unit": 120,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 120
+    },
+    "아메리카노_잔": {
+      "calories_per_unit": 10,
+      "unit": "잔",
+      "count_per_unit": 1,
+      "individual_unit": "잔",
+      "calories_per_individual": 10
+    },
+    "프링글스_개": {
+      "calories_per_unit": 530,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 530
+    },
+    "몬스터에너지_캔": {
+      "calories_per_unit": 210,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 210
+    },
+    "칸쵸_봉지": {
+      "calories_per_unit": 260,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 260
+    },
+    "환타_캔": {
+      "calories_per_unit": 160,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 160
+    },
+    "양파링_봉지": {
+      "calories_per_unit": 330,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 330
+    },
+    "커피우유_개": {
+      "calories_per_unit": 150,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 150
+    },
+    "오레오_봉지": {
+      "calories_per_unit": 480,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 480
+    },
+    "초코우유_개": {
+      "calories_per_unit": 180,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 180
+    },
+    "허니버터칩_봉지": {
+      "calories_per_unit": 390,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 390
+    },
+    "고래밥_봉지": {
+      "calories_per_unit": 200,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 200
+    },
+    "비타500_개": {
+      "calories_per_unit": 65,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 65
+    },
+    "자갈치_봉지": {
+      "calories_per_unit": 280,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 280
+    },
+    "레몬에이드_캔": {
+      "calories_per_unit": 150,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 150
+    },
+    "다이제_박스": {
+      "calories_per_unit": 1800,
+      "unit": "박스",
+      "count_per_unit": 12,
+      "individual_unit": "개",
+      "calories_per_individual": 150
+    },
+    "아이스티_캔": {
+      "calories_per_unit": 130,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 130
+    },
+    "마이쮸_개": {
+      "calories_per_unit": 45,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 45
+    },
+    "복숭아아이스티_캔": {
+      "calories_per_unit": 130,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 130
+    },
+    "칙촉_봉지": {
+      "calories_per_unit": 420,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 420
+    },
+    "딸기우유_개": {
+      "calories_per_unit": 180,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 180
+    },
+    "쿠크다스_봉지": {
+      "calories_per_unit": 350,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 350
+    },
+    "데미소다_캔": {
+      "calories_per_unit": 110,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 110
+    },
+    "홈런볼_봉지": {
+      "calories_per_unit": 280,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 280
+    },
+    "맥콜_캔": {
+      "calories_per_unit": 140,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 140
+    },
+    "감자깡_봉지": {
+      "calories_per_unit": 310,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 310
+    },
+    "웰치스_캔": {
+      "calories_per_unit": 180,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 180
+    },
+    "썬칩_봉지": {
+      "calories_per_unit": 360,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 360
+    },
+    "토레타_캔": {
+      "calories_per_unit": 80,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 80
+    },
+    "치토스_봉지": {
+      "calories_per_unit": 340,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 340
+    },
+    "파워에이드_캔": {
+      "calories_per_unit": 80,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 80
+    },
+    "맛동산_봉지": {
+      "calories_per_unit": 450,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 450
+    },
+    "코코팜_캔": {
+      "calories_per_unit": 120,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 120
+    },
+    "스니커즈_개": {
+      "calories_per_unit": 280,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 280
+    },
+    "핫초코_잔": {
+      "calories_per_unit": 150,
+      "unit": "잔",
+      "count_per_unit": 1,
+      "individual_unit": "잔",
+      "calories_per_individual": 150
+    },
+    "콘칩_봉지": {
+      "calories_per_unit": 330,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 330
+    },
+    "게토레이_캔": {
+      "calories_per_unit": 120,
+      "unit": "캔",
+      "count_per_unit": 1,
+      "individual_unit": "캔",
+      "calories_per_individual": 120
+    },
+    "브라우니_개": {
+      "calories_per_unit": 320,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 320
+    },
+    "녹차라떼_잔": {
+      "calories_per_unit": 200,
+      "unit": "잔",
+      "count_per_unit": 1,
+      "individual_unit": "잔",
+      "calories_per_individual": 200
+    },
+    "에이스_봉지": {
+      "calories_per_unit": 360,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 360
+    },
+    "카페라떼_잔": {
+      "calories_per_unit": 180,
+      "unit": "잔",
+      "count_per_unit": 1,
+      "individual_unit": "잔",
+      "calories_per_individual": 180
+    },
+    "버터와플_봉지": {
+      "calories_per_unit": 400,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 400
+    },
+    "바나나우유_개": {
+      "calories_per_unit": 220,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 220
+    },
+    "마가렛트_봉지": {
+      "calories_per_unit": 350,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 350
+    },
+    "요구르트_개": {
+      "calories_per_unit": 65,
+      "unit": "개",
+      "count_per_unit": 1,
+      "individual_unit": "개",
+      "calories_per_individual": 65
+    },
+    "초코송이_봉지": {
+      "calories_per_unit": 280,
+      "unit": "봉지",
+      "count_per_unit": 1,
+      "individual_unit": "봉지",
+      "calories_per_individual": 280
+    },
+    "밀크티_잔": {
+      "calories_per_unit": 250,
+      "unit": "잔",
+      "count_per_unit": 1,
+      "individual_unit": "잔",
+      "calories_per_individual": 250
     }
   }
 }
